@@ -1,79 +1,89 @@
 import { Link } from "react-router-dom";
-import Nav from "../components/Nav";
-import Footer from "../components/Footer";
 
 export default function Privacy() {
   return (
-    <>
-      <Nav />
-      <main className="legal container">
-        <Link to="/" className="back">← Voltar ao início</Link>
-        <h1>Política de Privacidade</h1>
-        <div className="lastupdate">Última atualização: abril de 2026</div>
+    <main className="legal">
+      <Link to="/" className="back">← Back to home</Link>
+      <h1>Privacy Policy</h1>
+      <p><strong>Last updated:</strong> April 14, 2026</p>
+      <p>
+        This Privacy Policy explains how Lucas Nicoloso IT ("we", "us", or "our")
+        collects, uses, and protects your information when you use the MediT mobile
+        application.
+      </p>
 
-        <p>
-          O MediT ("nós") respeita a sua privacidade e está comprometido com a proteção
-          dos seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados
-          (Lei nº 13.709/2018 — LGPD).
-        </p>
+      <h2>1. Information We Collect</h2>
+      <p>
+        <strong>1.1 Authentication Data (Optional):</strong> To personalize and sync
+        your experience, we offer login via Firebase Anonymous Auth, Email/Password,
+        and Google OAuth. If you create an account, we store your email and display
+        name in Google Firestore. If you remain anonymous, no personally identifiable
+        information is collected.
+      </p>
+      <p>
+        <strong>1.2 Usage Data &amp; Preferences:</strong> We store data locally on
+        your device (via AsyncStorage) and optionally in the cloud (Google Firestore)
+        regarding your usage: saved mixes, listening statistics, completed breathing
+        sessions, favorites, and UI settings (dark/light theme and language).
+      </p>
+      <p>
+        <strong>1.3 Payment Data:</strong> Premium subscription processing is handled
+        by our partner, RevenueCat, in compliance with the Google Play Store. We do
+        not store credit card details. RevenueCat may collect transaction data
+        necessary for processing payments as per their own privacy policy.
+      </p>
+      <p>
+        <strong>1.4 Technical Network Data:</strong> When you download audio via our
+        CDN (Cloudflare R2), Cloudflare may automatically log standard access data
+        (like IP addresses and user-agents) for security and abuse mitigation. We do
+        not use this data to track you.
+      </p>
 
-        <h2>1. Dados que coletamos</h2>
-        <ul>
-          <li>Nome e e-mail (fornecidos no cadastro)</li>
-          <li>Dados de autenticação (Firebase Auth — e-mail/senha ou Google OAuth)</li>
-          <li>
-            Dados de uso: sessões de escuta, tempo acumulado, mixes salvos, sessões de
-            respiração, preferências (tema, idioma)
-          </li>
-        </ul>
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To provide, maintain, and improve the app (audio mixer, guided breathing, statistics).</li>
+        <li>To sync your settings and saved mixes across devices (if logged in).</li>
+        <li>To process Premium subscriptions.</li>
+        <li>To respond to user support requests.</li>
+      </ul>
 
-        <h2>2. Finalidade do tratamento</h2>
-        <p>Utilizamos seus dados para:</p>
-        <ul>
-          <li>Autenticar seu acesso ao app</li>
-          <li>Sincronizar configurações e mixes entre dispositivos</li>
-          <li>Exibir estatísticas pessoais de uso</li>
-          <li>Melhorar a experiência do app com base em padrões de uso agregados</li>
-        </ul>
+      <h2>3. Data Sharing</h2>
+      <p>
+        We do not sell, rent, or share your personal information with third parties
+        for marketing purposes.
+      </p>
+      <p>
+        <strong>Service Providers:</strong> We use Google Firebase (Storage/Auth),
+        RevenueCat (Payments), and Cloudflare (Audio CDN). These providers process
+        your data strictly according to their own security infrastructures and
+        privacy policies.
+      </p>
 
-        <h2>3. Base legal</h2>
-        <p>
-          O tratamento é realizado com base no seu consentimento (Art. 7º, I da LGPD)
-          concedido ao criar sua conta, e na execução do contrato de uso do app
-          (Art. 7º, V).
-        </p>
+      <h2>4. Data Security</h2>
+      <p>
+        We implement strict security rules in Google Firestore ensuring only your
+        authenticated user can access your data. All network communications use
+        HTTPS.
+      </p>
 
-        <h2>4. Compartilhamento</h2>
-        <p>
-          Seus dados não são vendidos, alugados ou compartilhados com terceiros para
-          fins de marketing. Os dados são armazenados no Google Firebase (servidores
-          nos EUA) para autenticação e sincronização.
-        </p>
+      <h2>5. Data Retention</h2>
+      <p>
+        If you delete your account, we will permanently delete your personal and
+        statistical data from our servers within 30 days. Data stored locally on
+        your device is destroyed if you uninstall the app.
+      </p>
 
-        <h2>5. Retenção</h2>
-        <p>
-          Seus dados são mantidos enquanto sua conta estiver ativa. Ao solicitar
-          exclusão da conta, todos os dados pessoais serão removidos em até 30 dias.
-        </p>
+      <h2>6. Your Rights</h2>
+      <p>
+        You have the right to access, correct, export, or request deletion of your
+        data at any time by contacting us.
+      </p>
 
-        <h2>6. Seus direitos (ARCO)</h2>
-        <p>Você pode, a qualquer momento:</p>
-        <ul>
-          <li>Acessar seus dados pessoais</li>
-          <li>Corrigir dados incompletos ou incorretos</li>
-          <li>Solicitar a exclusão dos seus dados</li>
-          <li>Revogar o consentimento</li>
-        </ul>
-        <p>Para exercer seus direitos, entre em contato pelo e-mail abaixo.</p>
-
-        <h2>7. Contato do Encarregado (DPO)</h2>
-        <p>
-          Lucas Nicoloso
-          <br />
-          <a href="mailto:support@lucasnicoloso.com">support@lucasnicoloso.com</a>
-        </p>
-      </main>
-      <Footer />
-    </>
+      <h2>7. Contact</h2>
+      <p>
+        For privacy inquiries, contact us at:{" "}
+        <a href="mailto:support@lucasnicoloso.com">support@lucasnicoloso.com</a>
+      </p>
+    </main>
   );
 }

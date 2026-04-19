@@ -1,97 +1,67 @@
 import { Link } from "react-router-dom";
-import Nav from "../components/Nav";
-import Footer from "../components/Footer";
 
 export default function Terms() {
   return (
-    <>
-      <Nav />
-      <main className="legal container">
-        <Link to="/" className="back">← Voltar ao início</Link>
-        <h1>Termos de Uso</h1>
-        <div className="lastupdate">Última atualização: abril de 2026</div>
+    <main className="legal">
+      <Link to="/" className="back">← Back to home</Link>
+      <h1>Terms of Use</h1>
+      <p>
+        By using the MediT app, you agree to these terms. If you do not agree,
+        please do not use the app.
+      </p>
 
-        <p>
-          Bem-vindo ao MediT. Ao baixar, acessar ou utilizar o aplicativo MediT
-          ("Aplicativo", "Serviço"), você concorda com estes Termos de Uso. Se você
-          não concorda, por favor não utilize o Aplicativo.
-        </p>
+      <h2>1. Premium Subscription</h2>
+      <p>
+        MediT offers a paid subscription via the Google Play Store. By subscribing,
+        you will be billed recurrently according to your chosen cycle (monthly,
+        quarterly, annual) at the displayed price. The subscription renews
+        automatically unless cancelled at least 24 hours before the current cycle
+        ends via your Google Play settings.
+      </p>
+      <p>
+        <strong>Free Trial:</strong> If offered, a free trial is available. If not
+        cancelled before the end of the trial period, you will be charged the full
+        subscription amount.
+      </p>
 
-        <h2>1. Sobre o Serviço</h2>
-        <p>
-          MediT é um aplicativo de meditação que oferece sons ambientes, mixagens
-          personalizáveis, respiração guiada e estatísticas de uso pessoal. O
-          Aplicativo é fornecido "como está", sem garantias de qualquer natureza.
-        </p>
+      <h2>2. App Content</h2>
+      <p>
+        The audio and visual content provided is intended exclusively for
+        relaxation, focus, and well-being. We do not guarantee that the app will
+        replace professional medical, psychological, or psychiatric treatment.
+      </p>
 
-        <h2>2. Conta de usuário</h2>
-        <p>
-          O uso do Aplicativo não requer cadastro obrigatório — você pode utilizá-lo
-          de forma anônima. Ao criar uma conta (e-mail/senha ou Google), você se
-          responsabiliza pelas informações fornecidas e pela segurança das suas
-          credenciais.
-        </p>
+      <h2>3. Acceptable Use</h2>
+      <p>
+        You agree not to: (a) Copy, modify, or distribute app audio files, code, or
+        assets; (b) Use the app for illegal purposes; (c) Attempt to reverse
+        engineer, decompile, or extract our source code.
+      </p>
 
-        <h2>3. Assinatura Premium</h2>
-        <p>
-          O MediT oferece recursos gratuitos e recursos Premium mediante assinatura
-          processada pelas lojas de aplicativos (Apple App Store / Google Play). As
-          cobranças, renovações e cancelamentos seguem as políticas da respectiva
-          loja. Para cancelar, utilize as configurações da sua conta na loja.
-        </p>
+      <h2>4. Limitation of Liability</h2>
+      <p>
+        The app is provided "as is". Lucas Nicoloso IT does not guarantee
+        uninterrupted or error-free operation. In no event shall we be liable for
+        any indirect, incidental, or consequential damages arising from the use of
+        the application.
+      </p>
 
-        <h2>4. Uso aceitável</h2>
-        <p>Você concorda em <strong>não</strong>:</p>
-        <ul>
-          <li>Utilizar o Aplicativo para fins ilegais ou não autorizados</li>
-          <li>Tentar burlar restrições técnicas ou de assinatura</li>
-          <li>Fazer engenharia reversa, descompilar ou extrair o código-fonte</li>
-          <li>Redistribuir ou comercializar o conteúdo do Aplicativo</li>
-        </ul>
+      <h2>5. Termination</h2>
+      <p>
+        We may suspend or terminate your access immediately, without prior notice,
+        for violation of these Terms or for operational reasons.
+      </p>
 
-        <h2>5. Propriedade intelectual</h2>
-        <p>
-          Todo o conteúdo do Aplicativo — incluindo áudios, ícones, textos, código e
-          design — é protegido por direitos autorais. O uso do Aplicativo concede
-          apenas uma licença pessoal, limitada, não exclusiva e intransferível.
-        </p>
+      <h2>6. Governing Law</h2>
+      <p>
+        These terms are governed by the laws of the Federative Republic of Brazil.
+      </p>
 
-        <h2>6. Avisos de saúde</h2>
-        <p>
-          O MediT <strong>não substitui</strong> atendimento médico, psicológico ou
-          psiquiátrico. Se você sofre de qualquer condição de saúde, consulte um
-          profissional antes de utilizar técnicas de respiração ou meditação.
-          Descontinue o uso se sentir desconforto.
-        </p>
-
-        <h2>7. Limitação de responsabilidade</h2>
-        <p>
-          Na máxima extensão permitida por lei, o MediT e seus desenvolvedores não se
-          responsabilizam por quaisquer danos diretos, indiretos, incidentais ou
-          consequenciais decorrentes do uso ou incapacidade de uso do Aplicativo.
-        </p>
-
-        <h2>8. Alterações</h2>
-        <p>
-          Podemos atualizar estes Termos a qualquer momento. Alterações significativas
-          serão comunicadas pelo Aplicativo ou pelo e-mail da conta. O uso continuado
-          após a notificação constitui aceite da nova versão.
-        </p>
-
-        <h2>9. Lei aplicável</h2>
-        <p>
-          Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica
-          eleito o foro da comarca de domicílio do usuário para dirimir quaisquer
-          controvérsias.
-        </p>
-
-        <h2>10. Contato</h2>
-        <p>
-          Dúvidas sobre estes Termos?{" "}
-          <a href="mailto:support@lucasnicoloso.com">support@lucasnicoloso.com</a>
-        </p>
-      </main>
-      <Footer />
-    </>
+      <h2>7. Contact</h2>
+      <p>
+        Email:{" "}
+        <a href="mailto:support@lucasnicoloso.com">support@lucasnicoloso.com</a>
+      </p>
+    </main>
   );
 }
